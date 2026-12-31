@@ -6,3 +6,15 @@ __pycache__/
 .env
 reports/*
 data/student.json
+
+# Packaging output and local test caches
+/build/
+/dist/
+.pytest_cache/
+.coverage
+
+# Local student data and SQLite sidecar files
+/data/profile.json
+/data/*.db
+/data/*.db-*
+/data/*.sqlite*

@@ -7,7 +7,12 @@ block_cipher = None
 customtkinter_datas = collect_data_files('customtkinter')
 
 added_files = [
-    ('data', 'data'),
+    ('data/bus_routes.json', 'data'),
+    ('data/courses.json', 'data'),
+    ('data/fees.json', 'data'),
+    ('data/grading.json', 'data'),
+    ('data/policies.json', 'data'),
+    ('data/programs.json', 'data'),
     *customtkinter_datas
 ]
 
